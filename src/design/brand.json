@@ -1,0 +1,139 @@
+{
+  "_readme": [
+    "This is the single editable parameter file for the bevel-design skill.",
+    "Copy it into your project, change values, then run:",
+    "  python3 ~/.claude/skills/bevel-design/scripts/apply_brand.py brand.json tokens.css",
+    "Anything you don't set falls back to the Bevel original value.",
+    "Keys prefixed with _ are comments and are ignored.",
+    "'accents' REPLACES the default set wholesale — list only the hues you want.",
+    "Everything else merges, so you can override a single value (e.g. just radius.bento)."
+  ],
+  "brand": {
+    "name": "Miles under skin",
+    "logoText": "Miles under skin",
+    "tagline": "Your runs, as a tattoo",
+    "subhead": "",
+    "primaryCta": "Upload your Strava ZIP",
+    "secondaryCta": "Where do I get it?"
+  },
+  "_mood": "sky | paper | inverted — sky adds the cloud gradient hero, paper is flat off-white, inverted makes ink the base",
+  "mood": "sky",
+  "palette": {
+    "_ink": "Near-black, NOT #000. The 5% of blue in it is what keeps the page calm.",
+    "ink": "#1f2025",
+    "_surface": "Off-white with a blue cast. Never a neutral gray — gray reads as unfinished.",
+    "surface": "#ebf0f8",
+    "_paper": "Pure white, reserved for cards and the nav pill so they lift off the surface.",
+    "paper": "#ffffff",
+    "_accents": "The atmosphere family. Used ONLY as translucent gradient washes at 20%/40%, never as flat fills. Trim this list to 1-4 hues for a more corporate feel.",
+    "accents": {
+      "yellow": "#ffd60a",
+      "cyan": "#ffe066"
+    },
+    "_textAlphas": "Secondary/tertiary text are alpha-derived from ink, not separate grays. Keeps everything in one family.",
+    "textSecondaryAlpha": 0.6,
+    "textTertiaryAlpha": 0.38
+  },
+  "type": {
+    "_stack": "Apple system stack with Inter as the cross-platform fallback. Swap the first entry for a custom face only if you have a real reason.",
+    "stack": "-apple-system, BlinkMacSystemFont, Inter, 'Segoe UI', sans-serif",
+    "_displayWeight": "600 everywhere. Going to 700 is the single fastest way to lose the look.",
+    "displayWeight": 600,
+    "bodyWeight": 400,
+    "uiWeight": 500,
+    "_displayTracking": "Negative tracking on large type; it optically tightens what size loosens.",
+    "displayTracking": "-0.03em",
+    "subheadTracking": "-0.01em",
+    "eyebrowTracking": "0.1em",
+    "_displayLeading": "1.0 — big headings read as one stacked block.",
+    "displayLeading": 1.0,
+    "bodyLeading": 1.3,
+    "_scale": "Fluid clamp() ranges: [min, max] in rem. The viewport interpolation is generated for you.",
+    "scale": {
+      "h1": [
+        3,
+        5
+      ],
+      "h2": [
+        2.5,
+        4
+      ],
+      "h3": [
+        2,
+        2.5
+      ],
+      "h4": [
+        1.25,
+        1.5
+      ],
+      "h5": [
+        1.125,
+        1.125
+      ],
+      "h6": [
+        0.75,
+        0.75
+      ],
+      "body": [
+        1.125,
+        1.125
+      ],
+      "lead": [
+        1.25,
+        1.5
+      ],
+      "eyebrow": [
+        0.875,
+        0.875
+      ]
+    }
+  },
+  "radius": {
+    "_note": "Four values, no more. A stray 4px or 12px radius reads as a different website.",
+    "bento": "36px",
+    "card": "1.5rem",
+    "input": "0.5rem",
+    "pill": "8rem"
+  },
+  "layout": {
+    "maxWidth": "90rem",
+    "columns": 12,
+    "_gutter": "Fluid: 1rem on mobile up to 2rem on desktop.",
+    "gutterMin": "1rem",
+    "gutterMax": "2rem",
+    "_sectionPadding": "Fluid vertical rhythm. Fixed padding is the tell of a template.",
+    "sectionPaddingMin": "5rem",
+    "sectionPaddingMax": "10rem"
+  },
+  "motion": {
+    "_ease": "Expo-out. Slow start-fast-settle. This specific curve is a big part of the feel.",
+    "ease": "cubic-bezier(.19, 1, .22, 1)",
+    "revealDuration": "0.6s",
+    "hoverDuration": "0.25s",
+    "_enabled": "Set false to ship a fully static page. prefers-reduced-motion is always honored regardless.",
+    "enabled": true
+  },
+  "effects": {
+    "_glassBlur": "Backdrop blur for the nav pill and floating chips.",
+    "glassBlur": "0.75rem",
+    "_shadowFloat": "Devices floating over a surface. Big, soft, low-opacity.",
+    "shadowFloat": "0 8px 20px 5px rgba(0, 0, 0, 0.30)",
+    "shadowCard": "0 0.25rem 1rem rgba(0, 0, 0, 0.15)",
+    "_shadowGlass": "Inset top highlight that sells the glass edge.",
+    "shadowGlass": "inset 0 1px rgba(255, 255, 255, 0.36)",
+    "_maskFade": "Edge mask for marquees so items dissolve instead of clipping.",
+    "maskFade": "linear-gradient(90deg, transparent 0%, #000 20%, #000 80%, transparent 100%)"
+  },
+  "_sections": "Order matters — this is the narrative arc: promise, proof, capability, depth, trust, ask.",
+  "sections": [
+    "hero",
+    "tool",
+    "story",
+    "steps",
+    "origin",
+    "bento",
+    "faq",
+    "finalCta",
+    "footer"
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://20githubviki.github.io/running-route-tattoo/sitemap.xml
